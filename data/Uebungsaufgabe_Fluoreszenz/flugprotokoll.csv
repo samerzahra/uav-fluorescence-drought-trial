@@ -1,0 +1,6 @@
+Flug,Datum,Uhrzeit_Start,PAR_umol_m2_s,Lufttemp_C,Bewoelkung,Anmerkung
+1,2026-05-06,09:55,820,14.5,leicht bewölkt,
+2,2026-05-13,10:10,760,16.0,"bewölkt, diffus",
+3,2026-05-20,12:40,1650,24.5,wolkenlos,Flug wegen Terminverschiebung zur Mittagszeit
+4,2026-05-27,10:05,900,19.0,leicht bewölkt,"Akkuwechsel, Ostrand Block 1 evtl. unvollständig"
+5,2026-06-03,09:50,840,21.0,leicht bewölkt,

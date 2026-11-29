@@ -1,0 +1,17 @@
+Feldbuch – Trockenstressversuch Winterweizen 2026 (Saatzucht Leinetal, fiktiv)
+Standort: Versuchsfeld bei Einbeck, Parzellen 1,5 m x 6 m, 4 Blöcke, Split-Plot
+(Hauptparzelle = Wasservariante als Streifen je Block, Unterparzelle = Genotyp, randomisiert)
+
+28.04.2026  Rainout-Shelter über den Trockenstress-Streifen geschlossen.
+            Bewässerte Streifen: Tropfbewässerung nach Bedarf (Bodenfeuchte > 60 % nFK).
+02.05.2026  Block 4 (Reihen 10–12, Südende) liegt auf sandigerer Kuppe, trocknet erfahrungsgemäß schneller ab.
+22.05.2026  Wildschwein-Suhle in Parzelle 2010, ca. ein Drittel der Fläche zerstört.
+26.05.2026  G07 schiebt auffällig früh (ca. 5–6 Tage vor dem Mittel der Prüfglieder).
+06.–10.06.  Hitzeperiode, Tageshöchstwerte bis 32 °C.
+28.07.2026  Parzellenernte. Erträge auf 86 % TS korrigiert.
+
+Hinweise Datenablage:
+- Raster: Orthomosaike je Flug, EPSG:25832, 10 cm Bodenauflösung, NoData = NaN
+- Fluoreszenz-Raster: effektive Quantenausbeute PhiPSII (lichtadaptiert), 0–1
+- NDVI aus Multispektralkamera, zeitgleich geflogen und koregistriert
+- Handmessungen: PAM-Fluorometer, lichtadaptiert, 3 Blätter je Referenzparzelle (Fahnenblatt)
