@@ -1,7 +1,7 @@
 # Übungsaufgabe: Drohnen-Fluoreszenz im Trockenstressversuch
 
 > **Simulierter Datensatz zur Vorbereitung.** Alle Daten, Firmen- und Sortennamen sind künstlich erzeugt.
-> Zeitbudget: **5–8 Stunden.** Den Lösungsschlüssel erst nach der Abgabe öffnen.
+> Zeitbudget: **5–8 Stunden.**
 
 ---
 
