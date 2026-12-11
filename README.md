@@ -49,7 +49,7 @@ All data decisions are documented in [`docs/qc_log.md`](docs/qc_log.md).
 
 ## Limitations
 
-- Fluorescence shows the photosynthetic status at the time of the flight. It does not capture phenology or events after the last flight (example G07: early heading and heat at flowering).
+- Fluorescence shows the photosynthetic status at the time of the flight. It does not capture phenology or events after the last flight (example G07: about 5 days earlier heading, so the heat of 6–10 June hit it in early grain filling rather than at anthesis).
 - Only 4 replicates of the water treatment, so the test has low power for small effects.
 - Drone and PAM differ by a small offset; absolute values would need a calibration.
 
