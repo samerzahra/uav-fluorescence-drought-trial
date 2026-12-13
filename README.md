@@ -14,7 +14,7 @@ Presentation of the results (German): [`slides/ergebnisse.pdf`](slides/ergebniss
 - Genotype differences in the drought response (genotype × treatment) appear **three weeks earlier** (flight 2 vs. flight 5).
 - At flight 2, the PhiPSII tolerance index ranks the genotypes like the final yield response (Spearman ρ = 0.94), **about 11 weeks before harvest**. NDVI at the same flight: ρ = 0.33.
 - The four most tolerant genotypes selected at flight 2 are exactly the four most tolerant by yield.
-- Drone PhiPSII agrees well with handheld PAM measurements (R² = 0.95, RMSE = 0.046), with a small systematic offset (bias = +0.04).
+- Drone PhiPSII agrees well with handheld PAM measurements over all flights (R² = 0.95, RMSE = 0.046), with a small systematic offset (bias = +0.04). Within single flights, R² rises from 0.42 (flight 1, small differences between plots) to 0.93 (flight 5).
 
 ![Relative drought effect over time](results/time_course_relative.png)
 
