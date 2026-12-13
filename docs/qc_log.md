@@ -1,6 +1,6 @@
 # Quality control log
 
-Simulated winter wheat drought trial 2026. Decisions made during data preparation (issues #1–#3).
+Simulated winter wheat drought trial 2026. Decisions made during data preparation (issues #1–#3, #22).
 
 | # | Data | Issue | Decision | Reason | Notebook |
 |---|---|---|---|---|---|
@@ -18,3 +18,4 @@ Simulated winter wheat drought trial 2026. Decisions made during data preparatio
 | 12 | PAM | PhiPSII = 6.14 (plot 4018, 2026-05-27, leaf 2) | remove | physically impossible; correct value unknown; 2 leaves remain | 03 |
 | 13 | Yield | plot 4008 −20 % vs. group median | keep | sandy knoll in block 4, plausible drought response | 03 |
 | 14 | Yield | G07 heading ~5 days earlier | keep, interpret with care | genotype trait, check in #6 | 03 |
+| 15 | PAM | two operators (AK, TB) | no correction | no relevant offset (TB − AK = 0.005, p = 0.33) | 04 |
