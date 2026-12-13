@@ -12,7 +12,7 @@ Presentation of the results (German): [`slides/ergebnisse.pdf`](slides/ergebniss
 
 - Fluorescence detects drought stress **two weeks earlier** than NDVI (significant from flight 2 vs. flight 4).
 - Genotype differences in the drought response (genotype × treatment) appear **three weeks earlier** (flight 2 vs. flight 5).
-- At flight 2, the PhiPSII tolerance index ranks the genotypes like the final yield response (Spearman ρ = 0.94), **about 11 weeks before harvest**. NDVI at the same flight: ρ = 0.33.
+- At flight 2, the PhiPSII tolerance index ranks the genotypes like the final yield response (Spearman ρ = 0.94, 95 % CI 0.75–0.99), **about 11 weeks before harvest**. NDVI at the same flight: ρ = 0.33 (not significant).
 - The four most tolerant genotypes selected at flight 2 are exactly the four most tolerant by yield.
 - Drone PhiPSII agrees well with handheld PAM measurements over all flights (R² = 0.95, RMSE = 0.046), with a small systematic offset (bias = +0.04). Within single flights, R² rises from 0.42 (flight 1, small differences between plots) to 0.93 (flight 5).
 
@@ -52,6 +52,7 @@ All data decisions are documented in [`docs/qc_log.md`](docs/qc_log.md).
 - Fluorescence shows the photosynthetic status at the time of the flight. It does not capture phenology or events after the last flight (example G07: about 5 days earlier heading, so the heat of 6–10 June hit it in early grain filling rather than at anthesis).
 - Only 4 replicates of the water treatment, so the test has low power for small effects.
 - Drone and PAM differ by a small offset; absolute values would need a calibration.
+- One site, one season and 12 genotypes (simulated data): the early ranking must be confirmed across years and sites before it is used for selection.
 
 ## Repository structure
 
