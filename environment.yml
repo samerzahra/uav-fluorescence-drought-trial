@@ -2,12 +2,14 @@ name: uav-fluoreszenz
 channels:
   - conda-forge
 dependencies:
-  - ipykernel
-  - rasterio
-  - seaborn
-  - rasterstats
   - python=3.12
-  - statsmodels
-  - jupyter
-  - matplotlib
-  - geopandas
+  - numpy=2.5
+  - pandas=3.1
+  - geopandas=1.2
+  - rasterio=1.5
+  - scipy=1.18
+  - statsmodels=0.15
+  - matplotlib=3.11
+  - jupyter=1.1
+  - ipykernel=7.4
+  

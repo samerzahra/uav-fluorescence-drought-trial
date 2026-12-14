@@ -92,7 +92,13 @@ conda env create -f environment.yml
 conda activate uav-fluoreszenz
 ```
 
-Open the notebooks in VS Code or Jupyter and run them in order from 01 to 06.
+Open the notebooks in VS Code or Jupyter and run them in order from 01 to 06, or run all notebooks from the command line:
+
+```
+jupyter nbconvert --to notebook --execute --inplace notebooks/01_load_data.ipynb notebooks/02_plot_metrics.ipynb notebooks/03_quality_control.ipynb notebooks/04_validation_pam.ipynb notebooks/05_drought_effect.ipynb notebooks/06_tolerance_ranking.ipynb
+```
+
+The CSV files in `results/` are recreated and should not change.
 
 ## Author
 
