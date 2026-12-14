@@ -222,6 +222,5 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-LOESUNG*.md
 *.zip
 ~$*
